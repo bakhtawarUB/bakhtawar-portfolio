@@ -101,7 +101,8 @@ general resume.
 ## Content placeholders to replace
 
 - `public/Bakhtawar_Kashif_CV.pdf` → keep the default CV current.
-- `public/media/og-image.svg` → 1200×630 social share image (SVG stand-in ships).
+- `public/media/og-image.png` → 1200×630 social share image (generated from
+  `og-image.svg` with sharp; re-run `sharp` after editing the SVG).
 
 The portrait ships as a compressed WebP at `public/media/photo.webp` (shown
 inside the ID card). Stack icons are vendored SVGs in `public/icons/`

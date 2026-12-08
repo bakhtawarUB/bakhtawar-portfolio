@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bakhtawar.dev/sitemap.xml
+Sitemap: https://bakhtawar-portfolio-theta.vercel.app/sitemap.xml

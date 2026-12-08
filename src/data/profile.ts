@@ -18,7 +18,7 @@ export const profile = {
   heroNote: 'Lahore, Pakistan · open to remote',
   availability: 'Open to new roles',
   email: 'engr.bakhtawar1@gmail.com',
-  siteUrl: 'https://bakhtawar.dev',
+  siteUrl: 'https://bakhtawar-portfolio-theta.vercel.app',
   linkedin: 'https://www.linkedin.com/in/bakhtawar-kashif-770a73256/',
   github: 'https://github.com/bakhtawarUB',
   cv: '/Bakhtawar_Kashif_CV.pdf',
