@@ -20,7 +20,7 @@ export const profile = {
   email: 'engr.bakhtawar1@gmail.com',
   siteUrl: 'https://bakhtawar.dev',
   linkedin: 'https://www.linkedin.com/in/bakhtawar-kashif-770a73256/',
-  github: 'https://github.com/Bakhtawar-Kashif2252',
+  github: 'https://github.com/bakhtawarUB',
   cv: '/Bakhtawar_Kashif_CV.pdf',
   about: {
     lede:
